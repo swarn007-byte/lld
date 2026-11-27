@@ -9,13 +9,13 @@ public class SnakeGame {
     private int score;
     private GameStatus status;
 
-    public SnakeGame(int width, int height, List<Food> foods) {
+    public SnakeGame(int width, int height, List<Food> foods){
         this.board = new Board(width, height);
         this.snake = new Snake(new Position(0, 0));
         this.foodQueue = new LinkedList<>(foods);
         this.score = 0;
         this.status = GameStatus.RUNNING;
-    }
+    } 
 
     // returns updated score, game over par -1 nahi, status se handle karo
     public void move(Direction dir) {
@@ -58,4 +58,5 @@ public class SnakeGame {
     public Snake getSnake() { return snake; }
     public Board getBoard() { return board; }
     public Food getNextFood() { return foodQueue.peek(); }
-}
+
+} 
