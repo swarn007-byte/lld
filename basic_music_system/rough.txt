@@ -1,0 +1,30 @@
+system should support{ 
+  Artists and songs
+  A centralized music library
+  Users creating playlists
+ Adding/removing songs from playlists
+ Shared songs across multiple playlists
+ Independent lifecycle management of objects
+}
+
+i hve music_library class
+so i have playlist class ->adding/removing songs , creating playlists
+
+artist class 
+song belong to artist
+all songs are stored in the music library
+
+
+note.
+deleting a playlist should not delete song itself
+
+
+
+core class
+1.library
+2.artist
+3.song
+4.playlist
+5.user
+
+
